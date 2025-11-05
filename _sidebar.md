@@ -4,7 +4,6 @@
 * [Your Fluid Class][fluid]
 * [Making a Bucket][bucket]
 * [Creating Cauldrons][cauldron]
-* [Useful Events][bucket]
 * [Relevant Events][event]
 
 [start_here]: https://github.com/no-name-provided/Functional_Fluids/wiki/Start-Here
