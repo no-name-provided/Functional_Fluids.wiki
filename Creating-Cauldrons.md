@@ -6,10 +6,10 @@ You will also need to tell the vanilla cauldron how to cope with your BucketItem
 
 1. Use a subclass of vanilla BucketItem which supports fluid capabilities, or otherwise special cases cauldron interactions (the method demonstrated in this mod)
 2. Manually add your interaction to `net.minecraft.core.cauldron.CauldronInteraction#EMPTY` while handling FMLCommonSetupEvent. This may require access transformers and enqueuing (untested)
-3. Mixin to `net.minecraft.core.cauldron.CauldronInteraction#addDefaultInteractions` and add a new entry mapping your bucketItem to an appropriate CauldronInteraction. (untested)
+3. Mixin to `net.minecraft.core.cauldron.CauldronInteraction#addDefaultInteractions` and add a new entry mapping your bucketItem to an appropriate CauldronInteraction (untested)
 3. Intercept one of the events that fire on right click, check for your bucket and Blocks.CAULDRON, manually change the blockstates, and replace your BucketItem with an empty bucket (not specifically tested, but most certainly possible)
 
-At this point, you will probably want to return to your [FluidType][ft] class and add a `addDripstoneDripping` to its properties. Don't forget that this is a new block, so it will need it's own localization, model, and blockstate jsons.
+At this point, you may want to return to your [FluidType][ft] class and call `addDripstoneDripping` on its properties parameter. Don't forget that this is a new block, so it will need it's own localization, model, and blockstate jsons.
 
 
 
