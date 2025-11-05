@@ -9,6 +9,9 @@ You will also need to tell the vanilla cauldron how to cope with your BucketItem
 3. Mixin to `net.minecraft.core.cauldron.CauldronInteraction#addDefaultInteractions` and add a new entry mapping your bucketItem to an appropriate CauldronInteraction. (untested)
 3. Intercept one of the events that fire on right click, check for your bucket and Blocks.CAULDRON, manually change the blockstates, and replace your BucketItem with an empty bucket (not specifically tested, but most certainly possible)
 
+At this point, you will probably want to return to your [FluidType][ft] class and add a `addDripstoneDripping` to its properties. Don't forget that this is a new block, so it will need it's own localization, model, and blockstate jsons.
+
 
 
 [clava]: https://github.com/no-name-provided/Functional_Fluids/blob/master/src/main/java/com/github/no_name_provided/fun_fluids/common/fluids/registries/ItemRegistry.java
+[ft]: https://github.com/no-name-provided/Functional_Fluids/wiki/Fluid-Types
