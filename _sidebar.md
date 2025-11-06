@@ -7,7 +7,7 @@
 * [Relevant Events][event]
 * [Data Generation][data]
 
-[start_here]: https://github.com/no-name-provided/Functional_Fluids/wiki/Start-Here
+[start_here]: https://github.com/no-name-provided/Functional_Fluids/wiki
 [fluidt]: https://github.com/no-name-provided/Functional_Fluids/wiki/Fluid-Types
 [fluid]: https://github.com/no-name-provided/Functional_Fluids/wiki/Creating-Your-Fluid-Class
 [cauldron]: https://github.com/no-name-provided/Functional_Fluids/wiki/Creating-Cauldrons
