@@ -1,8 +1,10 @@
-Fluid types are children of [FluidType][type]. They contain a collection of properties, attributes, and methods common to all fluids. Every fluid must have a type. Some properties are shared between fluids and types - the fluid will generally take precedence, with the fluidtype acting as a fallback for otherwise undefined behavior. For an example of a typical fluid type, see [CoolLavaFluidType][example].
+Fluid types are children of [FluidType][type]. When adding a fluid, this is typically the first class you'll create. They contain a collection of properties, attributes, and methods common to all fluids. Every fluid must have a type. Some properties are shared between fluids and types - the fluid will generally take precedence, with the fluid type acting as a fallback for otherwise undefined behavior. 
 
-When adding a fluid, this is typically the first class you'll create.
+To create an instance of your new fluid type class, you'll need to pass it an instance of `FluidType.Properties`. It's recommended you use `Properties#create` to do so. Specific properties can be assigned simple, constant values using the builder pattern. More complex settings require overrides on the fluid type class itself (these supersede the values in `Properties`). Most  fields have sensible defaults, and won't need to be manually set for most use cases. For an example of a fluid type with a mix of simple and complex settings, see [CoolLavaFluidType][example].
 
-FluidType classes need to be added to a deferred registry of type FluidType. See [FluidRegistries][reg] for an example.
+
+
+Fluid type classes need to be added to a deferred registry of type `FluidType`. See [FluidRegistries][reg] for an example.
 
 
 [type]: https://github.com/neoforged/NeoForge/blob/1.21.x/src/main/java/net/neoforged/neoforge/fluids/FluidType.java
