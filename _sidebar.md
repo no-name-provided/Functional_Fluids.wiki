@@ -5,6 +5,7 @@
 * [Making a Bucket][bucket]
 * [Creating Cauldrons][cauldron]
 * [Relevant Events][event]
+* [Data Generation][data]
 
 [start_here]: https://github.com/no-name-provided/Functional_Fluids/wiki/Start-Here
 [fluidt]: https://github.com/no-name-provided/Functional_Fluids/wiki/Fluid-Types
@@ -13,3 +14,4 @@
 [bucket]: https://github.com/no-name-provided/Functional_Fluids/wiki/Creating-Buckets
 [texture]: https://github.com/no-name-provided/Functional_Fluids/wiki/Creating-Textures
 [event]: https://github.com/no-name-provided/Functional_Fluids/wiki/Relevant-Events
+[data]: https://github.com/no-name-provided/Functional_Fluids/wiki/Data
