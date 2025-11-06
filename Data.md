@@ -1,6 +1,11 @@
-Examples of properly formatted jsons can be found in the subfolders of [generated/resources][gr]. An example texture and corresponding animation definition can be found at [ThickAir.png][ta] and [ThickAir.png.mcmeta][tam], respectively. You are encouraged to use the [wiki][wiki] and/or [Misode][ms] for further exploration of manual data entry. The rest of this page will be dedicated to automatic data generation ("datagen").
+Examples of properly formatted jsons can be found in the subfolders of [generated/resources][gr]. An example texture and corresponding animation definition can be found at [ThickAir.png][ta] and [ThickAir.png.mcmeta][tam], respectively. For further exploration of manual data entry, you are encouraged to use the [wiki][wiki] and/or [Misode][ms]. The rest of this page will be dedicated to automatic data generation ("datagen").
 
-Information about automatic datagen is scattered around the [NeoForge docs][ndd]. It's recommended you take the time to go through at least on of these pages. Alternatively, KaupenJoe touches on datagen in several of his 1.21.1 video tutorials. Going forward, I will assume you have a basic understanding of (Neo)Forge datagen, have intercepted GatherDataEvent and have created and registered the relevant providers (as demonstrated in [Generators][gen].
+Information about automatic datagen is scattered around the [NeoForge docs][ndd]. It's recommended you take the time to go through at least one of these pages. Alternatively, KaupenJoe touches on datagen in several of his 1.21.1 video tutorials. Once you have a basic understanding of (Neo)Forge datagen,  intercept GatherDataEvent and create and register your providers (as demonstrated in [Generators][gen]). It's likely you'll want to create a provider for:
+- ItemModels
+- BlockModels
+- BlockStates
+- Localizations (language files)
+- Recipes
 
 
 [gr]: https://github.com/no-name-provided/Functional_Fluids/tree/master/src/generated/resources
