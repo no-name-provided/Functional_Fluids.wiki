@@ -1,5 +1,5 @@
 # Mandatory Events
-- RegisterClientExtensionsEvent (fluid textures)
+- RegisterClientExtensionsEvent (fluid textures, tints)
 
 # Optional Events
 - FMLCommonSetupEvent (fluid interactions)
