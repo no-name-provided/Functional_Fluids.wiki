@@ -5,7 +5,7 @@
 - [FMLCommonSetupEvent][fmlc] (fluid interactions)
 - [FMLClientSetupEvent][fmlcl] (fluid translucency)
 - [RegisterCauldronFluidContentEvent][ce] (cauldron capabilities)
-- [RegisterColorHandlersEvent][rch] (tinted models)
+- [RegisterColorHandlersEvent][rch] (dynamic/reusable models)
 - [RegisterCapabilitiesEvent][rc] (custom capabilities)
 - [GatherDataEvent][gd] (automatic data generation)
 
