@@ -7,7 +7,7 @@ If you came here directly, you might have missed the [<b>Fun</b><sub>ctional</su
 
 ***
 
-There's an excellent 1.19.1 [video tutorial][tut] by KaupenJoe. I recommend it if you require additional assistance.
+There's an excellent 1.19.1 [video tutorial][tut] by KaupenJoe. I recommend it if you require additional assistance. Do not that some of the semantics will be outdated by 1.20.1/1.21.1 standards.
 
 [ff]: https://github.com/no-name-provided/Functional_Fluids/tree/master
 [tut]: https://www.youtube.com/watch?v=cpklResYojQ&t=1s
