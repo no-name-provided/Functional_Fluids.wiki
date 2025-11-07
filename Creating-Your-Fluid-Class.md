@@ -9,6 +9,7 @@ The (abstract) container class is where you'll add advanced animations, sound ef
 A few notes:
 - Fluids typically have 8 distinct levels, and only in source blocks is `LEVEL` 8
 - Fluid height is typically LEVEL/9, such that a typical source block is 8/9ths of a meter tall
+- The number of fluid levels and the number of millibuckets in a block are completely unrelated
 - For safety, it's recommended you provide the following override for `beforeDestroyingBlock`:
 ```
     @Override
