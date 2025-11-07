@@ -1,9 +1,12 @@
 # Fluid API Wiki
 * [Start Here][start_here]
+### Mandatory
 * [Fluid Types][fluidt]
 * [Your Fluid Class][fluid]
+### Optional
 * [Making a Bucket][bucket]
 * [Creating Cauldrons][cauldron]
+### Related Miscellany
 * [Relevant Events][event]
 * [Data Generation][data]
 
