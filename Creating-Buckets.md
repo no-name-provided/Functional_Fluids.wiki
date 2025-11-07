@@ -5,7 +5,7 @@ Note that in my examples I use a subclass of BucketItem that supports cauldrons 
 ***
 
 
-**WARNING**: If you inherit from BaseFlowingFluid, then your bucket _must_ have a fluid capability registered. This is done automatically for BucketItem instances, but not BucketItem _subclasses_. Simple sublcasses clan likely reuse the Neoforge bucket handler. See [Common.Events][ce].
+**WARNING**: If you inherit from BaseFlowingFluid, then your bucket _must_ have a fluid capability registered. This is done automatically for BucketItem instances, but not BucketItem _subclasses_. Simple sublcasses can likely reuse the Neoforge bucket handler. See [Common.Events][ce].
 
 ***
 
