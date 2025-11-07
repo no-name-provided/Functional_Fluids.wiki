@@ -1,6 +1,6 @@
 Fluid types are children of [FluidType][type]. When adding a fluid, this is typically the first class you'll create. They contain a collection of properties, attributes, and methods common to all fluids. Every fluid must have a type. Some properties are shared between fluids and types - the fluid will generally take precedence, with the fluid type acting as a fallback for otherwise undefined behavior. 
 
-To create an instance of your new fluid type class, you'll need to pass it an instance of `FluidType.Properties`. It's recommended you use `Properties#create` to do so. Specific properties can be assigned simple, constant values using the builder pattern. More complex settings require overrides on the fluid type class itself (these supersede the values in `Properties`). Most  properties have sensible defaults, and won't need to be manually set for most use cases. For an example of a fluid type with a mix of simple and complex settings, see [CoolLavaFluidType][example].
+To create an instance of your new fluid type class, you'll need to pass it an instance of `FluidType.Properties`. It's recommended you use `Properties#create` to do so. Specific properties can be assigned simple, constant values using the builder pattern. More complex settings require overrides on the fluid type class itself (these supersede the values in `Properties`). Most properties have sensible defaults, and won't need to be manually set for most use cases. For an example of a fluid type with a mix of simple and complex settings, see [CoolLavaFluidType][example].
 
 
 
