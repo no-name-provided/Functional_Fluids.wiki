@@ -21,5 +21,5 @@ Buckets and tanks can be tinted similarly. Intercept the [various color handlers
 
 
 [vch]: https://github.com/neoforged/NeoForge/blob/1.21.x/src/client/java/net/neoforged/neoforge/client/event/RegisterColorHandlersEvent.java
-
+[fmlcs]: https://github.com/neoforged/FancyModLoader/blob/1.21.1/loader/src/main/java/net/neoforged/fml/event/lifecycle/FMLClientSetupEvent.java
 
