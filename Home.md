@@ -7,7 +7,7 @@ If you came here directly, you might have missed the [<b>Fun</b><sub>ctional</su
 
 ***
 
-There's an excellent 1.19.1 [video tutorial][tut] by KaupenJoe. I recommend it if you require additional assistance with earlier versions of Minecraft.
+There's an excellent 1.19.1 [video tutorial][tut] by KaupenJoe. I recommend it if you require additional assistance.
 
 [ff]: https://github.com/no-name-provided/Functional_Fluids/tree/master
 [tut]: https://www.youtube.com/watch?v=cpklResYojQ&t=1s
