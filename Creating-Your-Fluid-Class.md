@@ -1,4 +1,4 @@
-Your fluid class, an extension of FlowingFluid, actually defines your fluid. It's typically the second class you'll create when adding a fluid. Simple fluids can be easily created by inheriting from the convenience class [BaseFlowingFluid][bFluid]. However, doing this will cause method overrides to silently fail. If you need dynamic properties, or need to set any property that isn't supported by the BaseFlowingFluid.Properties class, then you will want to directly inherit from FlowingFluid.
+Your fluid class, an extension of `FlowingFluid`, actually defines your fluid. It's typically the second class you'll create when adding a fluid. Simple fluids can be easily created by inheriting from the convenience class [`BaseFlowingFluid`][bFluid]. However, doing this will cause method overrides to silently fail. If you need dynamic properties, or need to set any property that isn't supported by the `BaseFlowingFluid.Properties` class, then you will want to directly inherit from `FlowingFluid`.
 
 A fluid class is usually divided into three parts:
 - a container class, which defines everything except `createFluidStateDefinition`, `getAmount`, and `isSource`
