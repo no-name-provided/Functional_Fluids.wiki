@@ -1,6 +1,22 @@
-Your fluid class, an extension of FlowingFluid, actually defines your fluid. Simple fluids can be easily created by inheriting from the convenience class [BaseFlowingFluid][bFluid]. However, doing this will cause method overrides to silently fail. If you need dynamic properties, or need to set any property that isn't supported by the BaseFlowingFluid.Properties class, then you will want to directly inherit from FlowingFluid.
+Your fluid class, an extension of FlowingFluid, actually defines your fluid. It's typically the second class you'll create when adding a fluid. Simple fluids can be easily created by inheriting from the convenience class [BaseFlowingFluid][bFluid]. However, doing this will cause method overrides to silently fail. If you need dynamic properties, or need to set any property that isn't supported by the BaseFlowingFluid.Properties class, then you will want to directly inherit from FlowingFluid.
 
-This is where you'll add advanced animations, sound effects, some of your interaction logic, etc. Think of it as the class that really defines your fluid. It's typically the second class you'll create when adding a fluid. For a typical Fluid class, look at [CoolLavaFluid][clava].
+A fluid class is usually divided into three parts:
+- a container class, which defines everything except `createFluidStateDefinition`, `getAmount`, and `isSource`
+- two subclasses, which represent the flowing and stationary (or "source") blocks
+
+The (abstract) container class is where you'll add advanced animations, sound effects, some of your interaction logic, etc. Think of it as the class that really defines your fluid. The subclasses represent specific states (partial vs full fluid blocks), and are actually registered. For a typical set of Fluid classes, look at [CoolLavaFluid][clava].
+
+A few notes:
+- Fluids typically have 8 distinct levels, and only in source blocks is `LEVEL` 8
+- Fluid height is typically LEVEL/9, such that a typical source block is 8/9ths of a meter tall
+- For safety, it's recommended you provide the following override for `beforeDestroyingBlock`:
+```
+    @Override
+    protected void beforeDestroyingBlock(LevelAccessor level, BlockPos pos, BlockState state) {
+        BlockEntity blockEntity = state.hasBlockEntity() ? level.getBlockEntity(pos) : null;
+        Block.dropResources(state, level, pos, blockEntity);
+    }
+```
 
 Fluid classes need to be added to a deferred registry of type Fluid. See [FluidRegistries][reg] for an example.
 
