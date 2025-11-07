@@ -2,4 +2,12 @@ BucketItems are optional, and you're under no obligation to inherit from the van
 
 Note that in my examples I use a subclass of BucketItem that supports cauldrons via fluid capability. This is optional.
 
+***
+
+
+**WARNING**: If you inherit from BaseFlowingFLuid, then your bucket _must_ have a fluid capability registered. This is done automatically for BucketItem instances, but not BucketItem _subclasses_. Simple sublcasses clan likely reuse the Neoforge bucket handler. See [Common.Events][ce].
+
+***
+
 [ireg]: https://github.com/no-name-provided/Functional_Fluids/blob/master/src/main/java/com/github/no_name_provided/fun_fluids/common/fluids/registries/ItemRegistry.java
+[ce]: https://github.com/no-name-provided/Functional_Fluids/blob/master/src/main/java/com/github/no_name_provided/fun_fluids/common/Events.java#82
