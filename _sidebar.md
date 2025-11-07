@@ -3,6 +3,7 @@
 ### Mandatory
 * [Fluid Types][fluidt]
 * [Your Fluid Class][fluid]
+* [The Liquid Block][block]
 ### Optional
 * [Making a Bucket][bucket]
 * [Creating Cauldrons][cauldron]
@@ -13,6 +14,7 @@
 [start_here]: https://github.com/no-name-provided/Functional_Fluids/wiki
 [fluidt]: https://github.com/no-name-provided/Functional_Fluids/wiki/Fluid-Types
 [fluid]: https://github.com/no-name-provided/Functional_Fluids/wiki/Creating-Your-Fluid-Class
+[block]: https://github.com/no-name-provided/Functional_Fluids/wiki/The-Liquid-Block
 [cauldron]: https://github.com/no-name-provided/Functional_Fluids/wiki/Creating-Cauldrons
 [bucket]: https://github.com/no-name-provided/Functional_Fluids/wiki/Creating-Buckets
 [texture]: https://github.com/no-name-provided/Functional_Fluids/wiki/Creating-Textures
