@@ -1,7 +1,10 @@
 # Fluids
-One thing we didn't set in the Fluid/Fluidtype classes is the fluid's textures. If you're familiar with Minecraft modding, you might expect this texture to be specified in a model file, placed in a default location based on the fluid's registry name. You would be wrong. Texture locations are specified in [RegisterClientExtensionsEvent][ext] by passing a subclass of `IClientFluidTypeExtensions` and your fluid type to the `event#registerFluidType` method. This is also where you can set the Fluid's tinting and provide any custom render logic. These values are returned by methods, and may be dynamically calculated. A common use case is biome-specific coloration. A single fluid blockstate can display up to three distinct textures simultaneously - an underwater overlay, a normal blocktexture (you'll want to specify one for flowing blocks and one for still blocks), and a special blocktexture shown when the fluid directly touches a non-opaque block. Most of these are optional.
+One thing we didn't set in the Fluid/Fluidtype classes is the fluid's textures. If you're familiar with Minecraft modding, you might expect these textures to be specified in a model file saved in a default location based on the fluid's registry name. You would be wrong. Texture locations are specified in [RegisterClientExtensionsEvent][ext] by passing a subclass of `IClientFluidTypeExtensions` and your fluid type to the `event#registerFluidType` method. This is also where you can set the Fluid's tinting and provide any custom render logic. These values are encapsulated in methods, and may be dynamically calculated. A common use case is biome-specific coloration. A single fluid blockstate can display up to three distinct textures simultaneously - an underwater overlay, a normal blocktexture (you'll want to specify one for flowing blocks and one for still blocks), and a special texture shown when the fluid directly touches a non-opaque block. Most of these are optional.
+
+In the likely event you want your fluid to be translucent (as opposed to opaque), you'll need to intercept [FMLClientSetupEvent][fmlcs] and call `ItemBlockRenderTypes#setRenderLayer` on the your fluid source. Only call this method on your fluid source, not your `LiquidBlock`.
 
 Several examples can be found at [Client.Events][exte].
+
 
 ***
 
