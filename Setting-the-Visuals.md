@@ -14,7 +14,7 @@ Several examples can be found at [Client.Events][exte].
 [exte]: https://github.com/no-name-provided/Functional_Fluids/blob/master/src/main/java/com/github/no_name_provided/fun_fluids/client/Events.java
 [ext]: https://github.com/neoforged/NeoForge/blob/1.21.x/src/client/java/net/neoforged/neoforge/client/extensions/common/RegisterClientExtensionsEvent.java
 
-Buckets and tanks can be tinted similarly. Intercept the [various color handlers subevents][vch] and register an ItemColor/BlockColor for your buckets/tanks. If you don't have an artistic bent, it's recommended you use NeoForge's colorless generic textures and apply the same tint index to both your fluid and your bucket/tank. An example can be found at [Client.Events][exte].
+Buckets and tanks can be tinted similarly. Intercept the [various color handlers subevents][vch] and register an ItemColor/BlockColor for your buckets/tanks. If you don't have an artistic bent, it's recommended you use NeoForge's colorless generic textures and apply the same tint to both your fluid and your bucket/tank. An example can be found at [Client.Events][exte].
 
 
 [vch]: https://github.com/neoforged/NeoForge/blob/1.21.x/src/client/java/net/neoforged/neoforge/client/event/RegisterColorHandlersEvent.java
