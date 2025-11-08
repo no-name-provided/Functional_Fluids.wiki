@@ -11,7 +11,7 @@ Several examples can be found at [Client.Events][exte].
 
 **WARNING**: Do not overwrite the method signatures in `IClientFluidTypeExtensions` that accept only one parameter. These aren't used. If you _only_ overwrite these, then your game will crash on fluid tessellation. The signatures with multiple parameters are called first, and default to calling the parameterless methods.
 
-This is apparently known to the NeoForge team and functioning as intended.
+This is known to the NeoForge team and apparently functioning as intended.
 
 ***
 # Fluid Accessories
