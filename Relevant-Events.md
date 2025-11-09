@@ -2,12 +2,13 @@
 - [RegisterClientExtensionsEvent][rce] (fluid textures, tints)
 
 # Optional Events
-- [FMLCommonSetupEvent][fmlc] (fluid interactions)
+- [FMLCommonSetupEvent][fmlc] (interactions)
 - [FMLClientSetupEvent][fmlcl] (fluid translucency)
 - [RegisterCauldronFluidContentEvent][ce] (cauldron capabilities)
 - [RegisterColorHandlersEvent][rch] (dynamic/reusable models)
 - [RegisterCapabilitiesEvent][rc] (custom capabilities)
 - [GatherDataEvent][gd] (automatic data generation)
+- [Viewport(sub)Event][vse] (fog rendering)
 
 
 ***
@@ -21,3 +22,4 @@ Examples can be found throughout the **Fun**<sub>ctional</sub> **Fluids** codeba
 [rch]: https://github.com/neoforged/NeoForge/blob/1.21.x/src/client/java/net/neoforged/neoforge/client/event/RegisterColorHandlersEvent.java
 [rc]: https://github.com/neoforged/NeoForge/blob/1.21.x/src/main/java/net/neoforged/neoforge/capabilities/RegisterCapabilitiesEvent.java
 [gd]: https://github.com/neoforged/NeoForge/blob/1.21.1/src/main/java/net/neoforged/neoforge/data/event/GatherDataEvent.java
+[vse]: https://github.com/neoforged/NeoForge/blob/1.21.1/src/main/java/net/neoforged/neoforge/client/event/ViewportEvent.java
