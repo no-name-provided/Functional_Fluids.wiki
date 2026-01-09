@@ -9,5 +9,8 @@ If you came here directly, you might have missed the [<b>Fun</b><sub>ctional</su
 
 There's an excellent 1.19.1 [video tutorial][tut] by KaupenJoe. I recommend it if you require additional assistance. Do note that some of the semantics will be outdated by 1.20.1/1.21.1 standards.
 
+Those who only need to create simple fluids, and wish to forgo the Fluid API entirely, may instead create a ThingPack and add [Json Things][jsonthings] as a dependency.
+
 [ff]: https://github.com/no-name-provided/Functional_Fluids/tree/master
 [tut]: https://www.youtube.com/watch?v=cpklResYojQ&t=1s
+[jsonthings]: https://www.curseforge.com/minecraft/mc-mods/json-things
