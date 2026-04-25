@@ -9,6 +9,7 @@
 * [Making a Bucket][bucket]
 * [Creating Cauldrons][cauldron]
 ### Related Miscellany
+* [Fluidlogging][fl]
 * [Relevant Events][event]
 * [Data Generation][data]
 
@@ -20,5 +21,6 @@
 [cauldron]: https://github.com/no-name-provided/Functional_Fluids/wiki/Creating-Cauldrons
 [bucket]: https://github.com/no-name-provided/Functional_Fluids/wiki/Creating-Buckets
 [texture]: https://github.com/no-name-provided/Functional_Fluids/wiki/Creating-Textures
+[fl]: https://github.com/no-name-provided/Functional_Fluids/wiki/Fluidlogging
 [event]: https://github.com/no-name-provided/Functional_Fluids/wiki/Relevant-Events
 [data]: https://github.com/no-name-provided/Functional_Fluids/wiki/Data
