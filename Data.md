@@ -8,10 +8,10 @@ Information about automatic datagen is scattered around the [NeoForge docs][ndd]
 - Recipes
 
 
-[gr]: https://github.com/no-name-provided/Functional_Fluids/tree/master/src/generated/resources
-[ta]: https://github.com/no-name-provided/Functional_Fluids/blob/master/src/main/resources/assets/fun_fluids/textures/block/thick_air.png
-[tam]: https://github.com/no-name-provided/Functional_Fluids/blob/master/src/main/resources/assets/fun_fluids/textures/block/thick_air.png.mcmeta
+[gr]: https://github.com/no-name-provided/Functional_Fluids/tree/1.21.1-LTS/src/generated/resources
+[ta]: https://github.com/no-name-provided/Functional_Fluids/blob/1.21.1-LTS/src/main/resources/assets/fun_fluids/textures/block/thick_air.png
+[tam]: https://github.com/no-name-provided/Functional_Fluids/blob/1.21.1-LTS/src/main/resources/assets/fun_fluids/textures/block/thick_air.png.mcmeta
 [wiki]: https://minecraft.wiki/w/Mcmeta
 [ms]: https://misode.github.io/generators/
 [ndd]: https://docs.neoforged.net/docs/1.21.1/resources/client/models/datagen
-[gen]: https://github.com/no-name-provided/Functional_Fluids/blob/master/src/main/java/com/github/no_name_provided/fun_fluids/datagen/Generators.java
+[gen]: https://github.com/no-name-provided/Functional_Fluids/blob/1.21.1-LTS/src/main/java/com/github/no_name_provided/fun_fluids/datagen/Generators.java
