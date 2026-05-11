@@ -4,4 +4,4 @@ It's recommended you enter these in a separate deferred registry. They create pr
 
 
 
-[reg]: https://github.com/no-name-provided/Functional_Fluids/blob/master/src/main/java/com/github/no_name_provided/fun_fluids/common/fluids/registries/BlockRegistry.java
+[reg]: https://github.com/no-name-provided/Functional_Fluids/blob/1.21.1-LTS/src/main/java/com/github/no_name_provided/fun_fluids/common/fluids/registries/BlockRegistry.java
