@@ -13,5 +13,5 @@ At this point, you may want to return to your [FluidType][ft] class and call `ad
 
 
 
-[clava]: https://github.com/no-name-provided/Functional_Fluids/blob/master/src/main/java/com/github/no_name_provided/fun_fluids/common/fluids/registries/ItemRegistry.java
+[clava]: https://github.com/no-name-provided/Functional_Fluids/blob/1.21.1-LTS/src/main/java/com/github/no_name_provided/fun_fluids/common/fluids/registries/ItemRegistry.java
 [ft]: https://github.com/no-name-provided/Functional_Fluids/wiki/Fluid-Types
