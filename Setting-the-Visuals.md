@@ -28,4 +28,4 @@ A complex topic. This is primarily controlled by the `Camera` class and the [Vie
 [vch]: https://github.com/neoforged/NeoForge/blob/1.21.x/src/client/java/net/neoforged/neoforge/client/event/RegisterColorHandlersEvent.java
 [fmlcs]: https://github.com/neoforged/FancyModLoader/blob/1.21.1/loader/src/main/java/net/neoforged/fml/event/lifecycle/FMLClientSetupEvent.java
 [vse]: https://github.com/neoforged/NeoForge/blob/1.21.1/src/main/java/net/neoforged/neoforge/client/event/ViewportEvent.java
-[fog]: https://github.com/no-name-provided/Functional_Fluids/blob/master/src/main/java/com/github/no_name_provided/fun_fluids/mixin/Fun_Fluids_Camera.java
+[fog]: https://github.com/no-name-provided/Functional_Fluids/blob/1.21.1-LTS/src/main/java/com/github/no_name_provided/fun_fluids/mixin/Fun_Fluids_Camera.java
